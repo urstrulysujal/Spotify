@@ -1,0 +1,25 @@
+{
+  "name": "spotify-web-player",
+  "version": "1.0.0",
+  "description": "A Spotify-like web music player",
+  "main": "index.html",
+  "scripts": {
+    "dev": "live-server --port=3000",
+    "build": "echo 'No build process needed for static files'",
+    "start": "live-server --port=3000"
+  },
+  "keywords": [
+    "spotify",
+    "music",
+    "player",
+    "web"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "live-server": "^1.2.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
