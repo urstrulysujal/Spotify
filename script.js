@@ -23,7 +23,7 @@ async function getSongs(folder) {
     
     try {
         // Get the list of songs from the folder
-        let a = await fetch(`/${folder}/`);
+        let a = await fetch(`./${folder}/`);
         let response = await a.text();
         let div = document.createElement("div");
         div.innerHTML = response;
@@ -104,7 +104,7 @@ async function getSongs(folder) {
 }
 
 const playMusic = (track, pause = false) => {
-    currentSong.src = `/${currFolder}/` + encodeURIComponent(track);
+    currentSong.src = `./${currFolder}/` + encodeURIComponent(track);
     
     // Reset previous playing element's icon if it exists
     if (currentlyPlayingElement) {
@@ -160,7 +160,7 @@ async function displayAlbums() {
     
     try {
         // Get the list of all songs
-        let a = await fetch(`/songs/`);
+        let a = await fetch(`./songs/`);
         let response = await a.text();
         let div = document.createElement("div");
         div.innerHTML = response;
